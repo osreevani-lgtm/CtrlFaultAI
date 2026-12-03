@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1481798684.svg)](https://doi.org/10.5281/zenodo.24775825)
 # CtrlFaultAI
 ### An AI-Enabled Framework for Intelligent Fault Detection and Classification in Electric Controllers
 
