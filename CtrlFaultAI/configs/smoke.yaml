@@ -1,0 +1,11 @@
+window: 256
+stride: 128
+steps: 8
+features: full
+population: 3
+generations: 2
+candidate_epochs: 2
+epochs: 3
+seeds: [42]
+groups: 12
+length: 2048

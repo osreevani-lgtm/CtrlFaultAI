@@ -1,0 +1,2 @@
+accuracy,macro_f1,precision,recall,weighted_f1,balanced_accuracy,mcc,confusion,false_alarm,missed_detection,roc_auc,pr_auc,mean_ms,median_ms,p95_ms,p99_ms,deadline_violation,throughput,model,parameters,seed
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,"[[4, 0, 0, 0, 0, 0], [0, 2, 0, 0, 0, 0], [0, 0, 4, 0, 0, 0], [0, 0, 0, 4, 0, 0], [0, 0, 0, 0, 4, 0], [0, 0, 0, 0, 0, 4]]",0.0,0.0,1.0,1.0,0.3640033333340398,0.34535350005171495,0.4693795000434873,0.5693251900788711,0.0,2747.227589485607,CtrlFaultAI,80327,42

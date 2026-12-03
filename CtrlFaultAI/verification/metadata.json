@@ -1,0 +1,20 @@
+{
+  "dataset": "synthetic",
+  "seed": 42,
+  "device": "cpu",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.10.0+cpu",
+  "search_seconds": 1.2650556739999956,
+  "model_bytes": 330817,
+  "rss_bytes": 755712000,
+  "hyperparameters": {
+    "filters": 96,
+    "filters2": 32,
+    "kernel": 5,
+    "hidden": 32,
+    "attention": 32,
+    "batch": 16,
+    "dropout": 0.31764600912226726,
+    "lr": 0.00498335524704809
+  }
+}
